@@ -10,7 +10,10 @@ ipywidgets
 tqdm
 seaborn
 
-gym
-gymnasium
-ptan
-gymnasium[classic-control]
+# RL
+gymnasium[classic-control,atari,accept-rom-license]
+ptan>=0.8
+torch
+torchvision
+tensorboard
+ray[tune]
