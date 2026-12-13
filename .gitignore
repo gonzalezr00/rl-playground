@@ -1,2 +1,11 @@
 /workspace/src/__pycache__/*
+/workspace/src/runs/*
+/workspace/src/imgs/*
+/workspace/src/lib/__pycache__
+/workspace/src/models_out
+/workspace/src/logs
+/workspace/runs*
+/workspace/outputs/*
+/workspace/data/*
 .DS*
+.venv/
