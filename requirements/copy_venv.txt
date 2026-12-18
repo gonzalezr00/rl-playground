@@ -143,7 +143,7 @@ terminado==0.18.1
 tinycss2==1.5.1
 torch==2.15.0
 torchrl==0.15.0
-torchvision==0.18.1
+torchvision==0.29.2
 tornado==6.6.2
 tqdm==4.70.1
 traitlets==5.16.1
