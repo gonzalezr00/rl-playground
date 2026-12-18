@@ -5,6 +5,7 @@
 /workspace/src/models_out
 /workspace/src/logs
 /workspace/runs*
+/workspace/src/runs*
 /workspace/outputs/*
 /workspace/data/*
 .DS*
