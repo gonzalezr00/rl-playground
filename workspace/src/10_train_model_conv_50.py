@@ -66,7 +66,8 @@ if __name__ == "__main__":
     val_data = {"YNDX": data.load_relative(val_path)}
     env_val = environ.StocksEnv(val_data, bars_count=BARS_COUNT, state_1d=True)
 
-    net = models.DQNConv1D(env.observation_space.shape, env.action_space.n).to(device)
+    #net = models.DQNConv1D(env.observation_space.shape, env.action_space.n).to(device)
+    net = models.DQNConv1DLarge(env.observation_space.shape, env.action_space.n).to(device)
     tgt_net = ptan.agent.TargetNet(net)
 
     selector = ptan.actions.EpsilonGreedyActionSelector(EPS_START)
