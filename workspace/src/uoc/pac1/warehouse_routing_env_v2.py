@@ -1,5 +1,5 @@
 
-from workspace.src.pac1.warehouse_routing_env import WarehouseRoutingEnv as BaseWarehouseRoutingEnv
+from workspace.src.uoc.pac1.warehouse_routing_env import WarehouseRoutingEnv as BaseWarehouseRoutingEnv
 
 
 class WarehouseRoutingEnv(BaseWarehouseRoutingEnv):
