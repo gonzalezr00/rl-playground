@@ -14,8 +14,8 @@ from ignite.contrib.handlers import tensorboard_logger as tb_logger
 from lib import environ, data, models, common_ch10, validation
 
 SAVES_DIR = pathlib.Path("saves")
-STOCKS = "data/YNDX_160101_161231.csv"
-VAL_STOCKS = "data/YNDX_150101_151231.csv"
+STOCKS = "../data/YNDX_160101_161231.csv"
+VAL_STOCKS = "../data/YNDX_150101_151231.csv"
 
 BATCH_SIZE = 32
 BARS_COUNT = 10
