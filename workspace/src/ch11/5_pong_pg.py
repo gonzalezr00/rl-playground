@@ -99,7 +99,7 @@ if __name__ == "__main__":
             batch_actions_t = torch.as_tensor(batch_actions).to(device)
 
             scale_std = np.std(batch_scales)
-            batch_scale_v = torch.as_tensor(batch_scales).to(device)
+            batch_scale_v = torch.as_tensor(batch_scales, dtype=torch.float32).to(device)
 
             optimizer.zero_grad()
             logits_v = net(states_v)
