@@ -10,3 +10,4 @@
 /workspace/data/*
 .DS*
 .venv/
+workspace/src/ch11/lib/__pycache__*
